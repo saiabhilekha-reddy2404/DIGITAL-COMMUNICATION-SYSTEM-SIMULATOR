@@ -32,18 +32,29 @@ receiver, and Bit Error Rate calculation.
 - Testing: C++ Assertions
 
 ## Repository Structure
-
-```text
 Digital-Communication-System-Simulator/
+│
 ├── src/
+│   ├── main.cpp
+│   ├── algorithm.cpp
+│   └── utilities.cpp
+│
 ├── include/
+│   └── project.h
+│
 ├── tests/
+│   └── test.cpp
+│
 ├── data/
+│   ├── sample_input.txt
+│   └── sample_output.txt
+│
 ├── docs/
+│   └── working_principle.md
+│
 ├── README.md
 ├── Makefile
 └── LICENSE
-```
 
 ## Working Principle
 
